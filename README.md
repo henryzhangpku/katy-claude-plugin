@@ -31,9 +31,16 @@ Claude how to read and present the forecast (caption, hit rate, index proxy, sta
 /plugin install katy@quantsignals
 ```
 
-Claude asks for your **QS Research token** (starts `qsm_`) on install and keeps it in the system keychain. Change it
-later with `claude plugin configure katy`. Forecasts are a paid surface: the token is issued to KATY Premium and
-QuantSignals Premium/Gold members.
+Then connect your QuantSignals account: run `/mcp`, pick **plugin:katy:qs-research**, and choose **Authenticate**. A
+QuantSignals page opens; sign in with Discord, Google, Apple or email (the same account as the KATY app, FST and the
+QS Discord) and press **Allow**. In the Claude app, connect **QS Research** under Settings → Connectors the same way.
+
+- **Free account:** KATY's chart with its backtest and live track record, options IV and the news. Today's call is
+  for members, with links to the KATY app and the QS Discord.
+- **KATY Premium or QS Premium/Gold:** the full forecast (call, path, band) and the rest of QS Research's read-only
+  tools. Upgraded? Disconnect and connect again.
+
+Read-only: no orders, no broker access, no changes to your account. Disconnect from `/mcp` or the connector settings.
 
 ## What's inside
 

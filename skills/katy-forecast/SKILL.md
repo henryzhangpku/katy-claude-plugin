@@ -46,8 +46,9 @@ Rules, from the KATY app and extension:
 - `proxied: true`: say the index is read through its ETF (`index_proxy.note`). The numbers are already on the
   index's scale.
 - `available: false`: give `status.message` and the chart link. Do not invent a forecast.
-- `teaser` present: the account sees the backtest but not today's call. Say it needs KATY Premium or a
-  QuantSignals Premium/Gold membership. Never guess the held-back call.
+- `locked: true` (a free account): show what is there (track record, backtest, as-of) and say today's call is for
+  KATY Premium and QS Premium/Gold members. Offer the `teaser` links once, plainly: the KATY app (`katy_app`), the QS
+  Discord (`discord`), plans (`plans`). Never guess the held-back call or hint at its direction.
 - `band_at_end` null: say there is not enough backtest to draw a band. Never make one up.
 - Options IV: give the server's verdict and its note as they are. A null verdict means no answer, not "fair".
 - News never changes the forecast. If a fresh, material company headline points against the call, say
@@ -56,7 +57,7 @@ Rules, from the KATY app and extension:
 
 ## Errors
 
-- A tool error that says unauthorized: the plugin's QS Research token is missing, wrong or revoked. The user sets
-  it with `claude plugin configure katy`.
+- Not connected or unauthorized: the user signs in with `/mcp` → plugin:katy:qs-research → Authenticate (in the
+  Claude app: Settings → Connectors → QS Research). Any QuantSignals account works; a free one is enough to start.
 - `daily_only`: VIX-family indices have daily forecasts only. Ask again with `day`.
 - `unsupported_futures_root`: Katy covers ES, MES, NQ, MNQ, YM, MYM, RTY, M2K, CL, MCL, NG, GC, MGC, SI, ZN, ZB, 6E and 6J.
