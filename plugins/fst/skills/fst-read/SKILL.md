@@ -1,6 +1,6 @@
 ---
 name: fst-read
-description: Read and present FST's view of a US stock or ETF through the FST tools: the lean FST (QuantSignals' trading agent) would trade or why it has none, which signal families agree, each family's current call and public track record. Use when someone asks what FST thinks or would do on a ticker, whether QuantSignals' signals agree on a name, or how good QuantSignals' signals are.
+description: "Read and present FST's view of a US stock or ETF through the FST tools: the lean FST (QuantSignals' trading agent) would trade or why it has none, which signal families agree, each family's current call and public track record. Use when someone asks what FST thinks or would do on a ticker, whether QuantSignals' signals agree on a name, or how good QuantSignals' signals are."
 ---
 
 # FST's read

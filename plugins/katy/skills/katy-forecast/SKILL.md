@@ -1,6 +1,6 @@
 ---
 name: katy-forecast
-description: Read and present KATY's AI price forecast for a US stock, ETF or index through the QS Research tools, the way the KATY app and its TradingView extension show it. Use when someone asks what Katy says, for a Katy forecast or chart, where a ticker is heading according to Katy or QuantSignals, whether options on a name are cheap or rich, or for Katy's news read on a ticker.
+description: "Read and present KATY's AI price forecast for a US stock, ETF or index through the QS Research tools, the way the KATY app and its TradingView extension show it. Use when someone asks what Katy says, for a Katy forecast or chart, where a ticker is heading according to Katy or QuantSignals, whether options on a name are cheap or rich, or for Katy's news read on a ticker."
 ---
 
 # KATY forecast
