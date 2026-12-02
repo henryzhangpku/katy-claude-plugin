@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "katy",
-      "source": "./",
+      "source": "./plugins/katy",
       "description": "KATY's AI price forecast in Claude: chart, model path, calibrated band, live hit rate, options IV and news. Read-only."
     }
   ]

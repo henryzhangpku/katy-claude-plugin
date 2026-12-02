@@ -1,0 +1,62 @@
+# KATY for Claude
+
+KATY's AI price forecast inside Claude: the call, the model path with its calibrated ±1σ / ±2σ band, the live hit rate
+of the published call, options IV (cheap / fair / rich) and the news, for US stocks, ETFs and indices. It is the [KATY app](https://apps.apple.com/us/app/katy-charts-that-forecast/id6743690109)'s
+chart and the KATY TradingView extension's panel, in a conversation.
+
+**The chart.** In the Claude app (claude.ai, desktop, Cowork) the forecast comes with KATY's chart inline: the
+candles, the forward path from the model's "now", the ±1σ / ±2σ band, the dashed backtest line and the call, as the
+extension draws it on TradingView. In Claude Code's terminal you get the numbers and a link to the full chart.
+
+**Read-only, information only, not financial advice.** No orders, no runs, no writes. Every tool is a read on QS Research's MCP server
+(`https://research.quantsignals.xyz/mcp`).
+
+## Use
+
+```
+/katy NVDA
+/katy SPX day
+/katy AMD
+```
+
+Or just ask: "what does Katy say about TSLA this week?", "are AMD options cheap?". The `katy-forecast` skill tells
+Claude how to read and present the forecast (caption, hit rate, index proxy, stale and unavailable cases).
+
+## Install
+
+```
+/plugin marketplace add henryzhangpku/katy-claude-plugin
+/plugin install katy@quantsignals
+```
+
+Then connect your QuantSignals account: run `/mcp`, pick **plugin:katy:qs-research**, and choose **Authenticate**. A
+QuantSignals page opens; sign in with Discord, Google, Apple or email (the same account as the KATY app, FST and the
+QS Discord) and press **Allow**. In the Claude app, connect **QS Research** under Settings → Connectors the same way.
+
+- **Free account:** KATY's chart with its backtest and live track record, options IV and the news. Today's call is
+  for members, with links to the KATY app and the QS Discord.
+- **KATY Premium or QS Premium/Gold:** the full forecast (call, path, band) and the rest of QS Research's read-only
+  tools. Upgraded? Disconnect and connect again.
+
+Read-only: no orders, no broker access, no changes to your account. Disconnect from `/mcp` or the connector settings.
+
+## What's inside
+
+```
+.claude-plugin/marketplace.json                the "quantsignals" marketplace (this repo)
+plugins/katy/.claude-plugin/plugin.json        the plugin manifest and the QS Research MCP server
+plugins/katy/commands/katy.md                  /katy <symbol> [hour|day]
+plugins/katy/skills/katy-forecast/SKILL.md     how to read and present a Katy forecast
+store/                                         directory listing copy and screenshots (not part of the plugin)
+```
+
+The tools live in QS Research (`qs_research_katy_forecast`, `qs_research_options_iv`, `qs_research_news`). The band math matches the app and the extension.
+
+## Documentation
+
+https://research.quantsignals.xyz/claude
+
+## Privacy
+
+The plugin sends the symbols you ask about and your token to research.quantsignals.xyz, nothing else.
+Privacy policy: https://quantsignals.xyz/privacy-policy

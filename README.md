@@ -43,10 +43,11 @@ Read-only: no orders, no broker access, no changes to your account. Disconnect f
 ## What's inside
 
 ```
-.claude-plugin/plugin.json       manifest, the token option, the QS Research MCP server
-.claude-plugin/marketplace.json  the "quantsignals" marketplace (this repo)
-commands/katy.md                 /katy <symbol> [hour|day]
-skills/katy-forecast/SKILL.md    how to read and present a Katy forecast
+.claude-plugin/marketplace.json                the "quantsignals" marketplace (this repo)
+plugins/katy/.claude-plugin/plugin.json        the plugin manifest and the QS Research MCP server
+plugins/katy/commands/katy.md                  /katy <symbol> [hour|day]
+plugins/katy/skills/katy-forecast/SKILL.md     how to read and present a Katy forecast
+store/                                         directory listing copy and screenshots (not part of the plugin)
 ```
 
 The tools live in QS Research (`qs_research_katy_forecast`, `qs_research_options_iv`, `qs_research_news`). The band math matches the app and the extension.
