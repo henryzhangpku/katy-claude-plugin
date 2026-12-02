@@ -52,7 +52,8 @@ Rules, from the KATY app and extension:
 - Options IV: give the server's verdict and its note as they are. A null verdict means no answer, not "fair".
 - News never changes the forecast. If a fresh, material company headline points against the call, say
   "chart and news disagree" and leave it there. Do not combine them into a score.
-- Information only, not financial advice. Say so once when you give a call. Never give advice, a position size or
+- Information only, not personal investment advice (give the tool's `disclaimer` once when you give a call;
+  QuantSignals is not paid to promote what it covers and may hold positions in it). Never give advice, a position size or
   an order.
 
 ## Errors

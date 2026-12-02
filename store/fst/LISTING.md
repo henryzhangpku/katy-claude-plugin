@@ -53,3 +53,7 @@ Open in FST passes the ticker only and never opens an order ticket; a Premium te
 ## Plugin bundle
 
 Repository `henryzhangpku/katy-claude-plugin`, plugin path `plugins/fst`, branch `main`.
+
+## Disclosure (directory policy, Henry 12-02)
+
+Not personal investment advice: the same read goes to every user and does not consider anyone's own situation. QuantSignals is not paid by any company to promote the securities it covers; QuantSignals, its owner or staff may hold positions in securities KATY and FST cover.

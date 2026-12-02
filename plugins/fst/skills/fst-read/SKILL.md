@@ -31,7 +31,8 @@ Rules:
 - "No lean" is an answer: give the `why` (for example "waiting: no second family agrees yet").
 - `locked: true` (a free account): show the track records, say FST's read and the calls are for QS Premium and Gold
   members, and offer the `teaser` links once (`discord`, `plans`). Never guess the held-back read.
-- Information only, not financial advice. Never give a position size or an order; to act, the person opens FST
+- Information only, not personal investment advice (give the tool's `disclaimer` once when you give a call;
+  QuantSignals is not paid to promote what it covers and may hold positions in it). Never give a position size or an order; to act, the person opens FST
   (`open_in_fst`), which only prefills the ticker.
 - Crypto is not covered here; say so if asked.
 

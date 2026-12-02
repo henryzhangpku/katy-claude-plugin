@@ -1,8 +1,8 @@
 {
   "name": "katy",
   "displayName": "KATY",
-  "version": "0.4.2",
-  "description": "KATY's AI price forecast in Claude: the chart, the model path with its calibrated band, the live hit rate, options IV and the news, for US stocks, ETFs and indices. Read-only; information only, not financial advice.",
+  "version": "0.4.3",
+  "description": "KATY's AI price forecast in Claude: the chart, the model path with its calibrated band, the live hit rate, options IV and the news, for US stocks, ETFs and indices. Read-only. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
   "author": {
     "name": "QuantSignals",
     "url": "https://research.quantsignals.xyz"

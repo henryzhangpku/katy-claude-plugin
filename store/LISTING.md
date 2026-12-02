@@ -114,3 +114,7 @@ emails asking for test access (Verified review).
    plain "not available here".
 4. Repeat once with a free account to see the locked card.
 5. Claude Code: install the plugin, `/mcp` → `plugin:katy:qs-research` → Authenticate, then `/katy NVDA`.
+
+## Disclosure (directory policy, Henry 12-02)
+
+Not personal investment advice: the same read goes to every user and does not consider anyone's own situation. QuantSignals is not paid by any company to promote the securities it covers; QuantSignals, its owner or staff may hold positions in securities KATY and FST cover.

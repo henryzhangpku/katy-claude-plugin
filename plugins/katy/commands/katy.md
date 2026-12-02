@@ -14,3 +14,6 @@ Follow the `katy-forecast` skill. In short:
    - `qs_research_options_iv` with the symbol (stocks and ETFs)
    - `qs_research_news` with the symbol, `days` 3, `limit` 5
 3. Present it as the skill describes. Information only: no advice, no order, no position size.
+
+End with the tool's `disclaimer` line: not personal investment advice; QuantSignals is not paid to promote
+what it covers and may hold positions in it.

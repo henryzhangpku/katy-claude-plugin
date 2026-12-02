@@ -36,3 +36,7 @@ https://research.quantsignals.xyz/claude/fst
 
 The plugin sends the tickers you ask about and your sign-in token to research.quantsignals.xyz, nothing else.
 Privacy policy: https://quantsignals.xyz/privacy-policy
+
+## Disclosure
+
+Not personal investment advice: the same read goes to every user and does not consider anyone's own situation. QuantSignals is not paid by any company to promote the securities it covers; QuantSignals, its owner or staff may hold positions in securities KATY and FST cover.
