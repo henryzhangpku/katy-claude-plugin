@@ -1,6 +1,7 @@
 {
   "name": "katy",
-  "version": "0.4.1",
+  "displayName": "KATY",
+  "version": "0.4.2",
   "description": "KATY's AI price forecast in Claude: the chart, the model path with its calibrated band, the live hit rate, options IV and the news, for US stocks, ETFs and indices. Read-only; information only, not financial advice.",
   "author": {
     "name": "QuantSignals",
@@ -22,5 +23,8 @@
       "type": "http",
       "url": "https://research.quantsignals.xyz/mcp"
     }
-  }
+  },
+  "supportUrl": "https://discord.gg/quantsignals",
+  "repository": "https://github.com/henryzhangpku/katy-claude-plugin",
+  "documentationUrl": "https://research.quantsignals.xyz/claude"
 }
