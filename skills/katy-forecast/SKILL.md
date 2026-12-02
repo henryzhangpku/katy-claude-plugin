@@ -23,6 +23,10 @@ Call the independent tools in parallel. Symbols: `BTCUSDT` and `BINANCE:BTCUSDT`
 
 ## How to present it
 
+In the Claude app the tool result also shows KATY's chart card inline (candles, path, band, backtest). Do not draw
+a second chart or an artifact for the same forecast; write the short read below it. In a terminal, give the
+numbers and the `chart_url`.
+
 Lead with one line, then a compact block. Example shape:
 
 > **NVDA, hourly · NEUTRAL, −0.05% to 156.30 by Wed 4:00 AM PT**

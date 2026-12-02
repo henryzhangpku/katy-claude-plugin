@@ -1,6 +1,6 @@
 {
   "name": "katy",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "KATY's AI price forecast in Claude: the call, the model path and its calibrated band, the live hit rate, options IV and the news, for any US stock, ETF, index, crypto pair or CME future. Read-only.",
   "author": {
     "name": "QuantSignals",

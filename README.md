@@ -5,6 +5,10 @@ of the published call, options IV (cheap / fair / rich) and the news, for US sto
 pairs, forex and CME futures. It is the [KATY app](https://apps.apple.com/us/app/katy-charts-that-forecast/id6743690109)'s
 chart and the KATY TradingView extension's panel, in a conversation.
 
+**The chart.** In the Claude app (claude.ai, desktop, Cowork) the forecast comes with KATY's chart inline: the
+candles, the forward path from the model's "now", the ±1σ / ±2σ band, the dashed backtest line and the call, as the
+extension draws it on TradingView. In Claude Code's terminal you get the numbers and a link to the full chart.
+
 **Read-only.** No orders, no runs, no writes. Every tool is a read on QS Research's MCP server
 (`https://research.quantsignals.xyz/mcp`).
 
