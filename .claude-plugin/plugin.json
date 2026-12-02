@@ -1,0 +1,40 @@
+{
+  "name": "katy",
+  "version": "0.1.0",
+  "description": "KATY's AI price forecast in Claude: the call, the model path and its calibrated band, the live hit rate, options IV and the news, for any US stock, ETF, index, crypto pair or CME future. Read-only.",
+  "author": {
+    "name": "QuantSignals",
+    "url": "https://research.quantsignals.xyz"
+  },
+  "homepage": "https://research.quantsignals.xyz/katy-chart/SPY",
+  "privacyPolicyUrl": "https://quantsignals.xyz/privacy-policy",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": [
+    "trading",
+    "forecast",
+    "stocks",
+    "options",
+    "crypto",
+    "futures",
+    "katy",
+    "quantsignals"
+  ],
+  "userConfig": {
+    "qs_token": {
+      "type": "string",
+      "title": "QS Research token",
+      "description": "Your read-only QS Research MCP token (starts qsm_). Kept in the system keychain.",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "qs-research": {
+      "type": "http",
+      "url": "https://research.quantsignals.xyz/mcp",
+      "headers": {
+        "x-api-key": "${user_config.qs_token}"
+      }
+    }
+  }
+}
