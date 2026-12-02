@@ -37,12 +37,14 @@ validating and submitting work while it is private).
 > live outcomes, the backtest line, and the live hit rate of KATY's published calls, so you can judge the call
 > yourself.
 >
-> Three read-only tools:
+> Five read-only tools:
 > • KATY price forecast: the call (BUY, SELL or NEUTRAL), expected move, where the path ends and when, the band and
 >   the track record, hourly or daily, with the chart card.
 > • Options IV: are a stock's options cheap or rich right now? Implied against realized volatility on the live chain.
 > • Market news for a ticker: the QS News Reader's recent headlines, ranked by impact and labelled good, bad or
 >   unclear for holders.
+> • My trades and My P&L: your own closed trades on the accounts you connected to QuantSignals (stocks, options,
+>   Kalshi), each marked FST (QS automation opened it) or manual, and the P&L of each side.
 >
 > Sign in with Discord, Google, Apple or email. A free account shows the chart, backtest and track record; KATY
 > Premium and QS Premium/Gold members also see today's call. Nothing here places orders, connects a broker or changes
@@ -52,7 +54,9 @@ validating and submitting work while it is private).
 
 - API: our own (first-party), served from research.quantsignals.xyz.
 - Personal data: the QuantSignals account id and email from sign-in, the plan tier, a hashed connection token, the
-  client that connected and when it was last used. No conversation content is stored.
+  client that connected and when it was last used. The "My" tools read the signed-in member's own trade records from
+  their QuantSignals-connected accounts at request time (cached five minutes in memory, not stored). No conversation
+  content is stored.
 - Third-party sending: none from the connector. (Market data comes into our servers from licensed vendors; nothing
   about the user goes out.)
 - Retention: access tokens one hour; a connection lasts up to 30 days, then the person signs in again; revoked on

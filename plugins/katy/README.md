@@ -50,7 +50,9 @@ plugins/katy/skills/katy-forecast/SKILL.md     how to read and present a Katy fo
 store/                                         directory listing copy and screenshots (not part of the plugin)
 ```
 
-The tools live in QS Research (`qs_research_katy_forecast`, `qs_research_options_iv`, `qs_research_news`). The band math matches the app and the extension.
+The tools live in QS Research (`qs_research_katy_forecast`, `qs_research_options_iv`, `qs_research_news`, and for your own account `qs_research_my_trades` and `qs_research_my_pnl`). The band math matches the app and the extension.
+
+**Your trades, FST vs manual.** Signed in, ask "review my Kalshi trades: FST vs manual, and the P&L of each". `qs_research_my_trades` lists your closed trades on the accounts you connected to QuantSignals (QS Brokerage paper and linked brokers' stocks and options, Kalshi event contracts and perps), each marked **fst** (QS automation opened it: FST's runner, a QS server job, the Kalshi app's AUTO), **manual** (you did) or **unknown** (older app builds recorded no screen). `qs_research_my_pnl` gives the P&L split by source and market. Your own records only, read-only.
 
 ## Documentation
 
