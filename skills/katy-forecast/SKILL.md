@@ -1,6 +1,6 @@
 ---
 name: katy-forecast
-description: Read and present KATY's AI price forecast for a stock, ETF, index, crypto pair, forex pair or CME future through the QS Research tools, the way the KATY app and its TradingView extension show it. Use when someone asks what Katy says, for a Katy forecast or chart, where a ticker is heading according to Katy or QuantSignals, whether options on a name are cheap or rich, or for Katy's news read on a ticker.
+description: Read and present KATY's AI price forecast for a US stock, ETF or index through the QS Research tools, the way the KATY app and its TradingView extension show it. Use when someone asks what Katy says, for a Katy forecast or chart, where a ticker is heading according to Katy or QuantSignals, whether options on a name are cheap or rich, or for Katy's news read on a ticker.
 ---
 
 # KATY forecast
@@ -16,10 +16,9 @@ starts a run and never trades.
 | `qs_research_katy_forecast` (`symbol`, `timeframe` hour/day, `path_points`) | the panel: call, path end, band, hit rate, as-of |
 | `qs_research_options_iv` (`symbol`) | options cheap / fair / rich: IV vs realized vol, expiry, DTE |
 | `qs_research_news` (`symbol`, `days`, `limit`) | headlines read for holders (good / bad / unclear), ranked by impact |
-| `qs_research_gex_snapshot`, `qs_research_dark_pool_levels` (`ticker`) | key levels: call wall, put wall, big dark-pool prints |
 
-Call the independent tools in parallel. Symbols: `BTCUSDT` and `BINANCE:BTCUSDT` mean `BTCUSD`; `ES1!` means `/ES`;
-`US500` means `SPX`. A bare `ES` is the stock (Eversource), not the future.
+Call the independent tools in parallel. Coverage: US stocks, ETFs and indices (`SPX` is read through SPY and drawn on
+the index's scale). Crypto and futures are not available here; say so if asked.
 
 ## How to present it
 
@@ -53,11 +52,11 @@ Rules, from the KATY app and extension:
 - Options IV: give the server's verdict and its note as they are. A null verdict means no answer, not "fair".
 - News never changes the forecast. If a fresh, material company headline points against the call, say
   "chart and news disagree" and leave it there. Do not combine them into a score.
-- Never give advice, a position size or an order. To trade, point to the QS FST app.
+- Information only, not financial advice. Say so once when you give a call. Never give advice, a position size or
+  an order.
 
 ## Errors
 
 - Not connected or unauthorized: the user signs in with `/mcp` → plugin:katy:qs-research → Authenticate (in the
   Claude app: Settings → Connectors → QS Research). Any QuantSignals account works; a free one is enough to start.
-- `daily_only`: VIX-family indices have daily forecasts only. Ask again with `day`.
-- `unsupported_futures_root`: Katy covers ES, MES, NQ, MNQ, YM, MYM, RTY, M2K, CL, MCL, NG, GC, MGC, SI, ZN, ZB, 6E and 6J.
+- `crypto_not_available` or `futures_unavailable`: say plainly it covers US stocks, ETFs and indices here.

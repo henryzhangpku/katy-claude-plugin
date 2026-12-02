@@ -1,12 +1,17 @@
 {
   "name": "quantsignals",
-  "owner": { "name": "QuantSignals", "url": "https://research.quantsignals.xyz" },
-  "metadata": { "description": "QuantSignals plugins for Claude." },
+  "owner": {
+    "name": "QuantSignals",
+    "url": "https://research.quantsignals.xyz"
+  },
+  "metadata": {
+    "description": "QuantSignals plugins for Claude."
+  },
   "plugins": [
     {
       "name": "katy",
       "source": "./",
-      "description": "KATY's AI price forecast in Claude: call, model path, calibrated band, live hit rate, options IV and news. Read-only."
+      "description": "KATY's AI price forecast in Claude: chart, model path, calibrated band, live hit rate, options IV and news. Read-only."
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "name": "katy",
-  "version": "0.3.0",
-  "description": "KATY's AI price forecast in Claude: the call, the model path and its calibrated band, the live hit rate, options IV and the news, for any US stock, ETF, index, crypto pair or CME future. Read-only.",
+  "version": "0.4.0",
+  "description": "KATY's AI price forecast in Claude: the chart, the model path with its calibrated band, the live hit rate, options IV and the news, for US stocks, ETFs and indices. Read-only; information only, not financial advice.",
   "author": {
     "name": "QuantSignals",
     "url": "https://research.quantsignals.xyz"
   },
-  "homepage": "https://research.quantsignals.xyz/katy-chart/SPY",
+  "homepage": "https://research.quantsignals.xyz/claude",
   "privacyPolicyUrl": "https://quantsignals.xyz/privacy-policy",
   "icon": ".claude-plugin/icon.png",
   "keywords": [
@@ -14,8 +14,6 @@
     "forecast",
     "stocks",
     "options",
-    "crypto",
-    "futures",
     "katy",
     "quantsignals"
   ],
