@@ -1,0 +1,20 @@
+{
+  "name": "fst",
+  "displayName": "FST",
+  "version": "0.1.0",
+  "description": "FST's read in Claude: the lean QuantSignals' trading agent would trade on a US stock or ETF (or why not), each signal family's call and public track record, and a link into FST. Read-only; information only, not financial advice.",
+  "author": { "name": "QuantSignals", "url": "https://quantsignals.xyz" },
+  "homepage": "https://research.quantsignals.xyz/claude/fst",
+  "documentationUrl": "https://research.quantsignals.xyz/claude/fst",
+  "supportUrl": "https://discord.gg/quantsignals",
+  "repository": "https://github.com/henryzhangpku/katy-claude-plugin",
+  "privacyPolicyUrl": "https://quantsignals.xyz/privacy-policy",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": ["trading", "stocks", "options", "signals", "fst", "quantsignals"],
+  "mcpServers": {
+    "fst": {
+      "type": "http",
+      "url": "https://research.quantsignals.xyz/mcp/fst"
+    }
+  }
+}

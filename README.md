@@ -1,4 +1,10 @@
-# KATY for Claude
+# QuantSignals plugins for Claude
+
+This marketplace (`quantsignals`) holds two plugins: **KATY** (`plugins/katy`, forecasts and charts) and **FST**
+(`plugins/fst`, FST's read on a ticker). Install either with `/plugin install katy@quantsignals` or
+`/plugin install fst@quantsignals`.
+
+## KATY for Claude
 
 KATY's AI price forecast inside Claude: the call, the model path with its calibrated ±1σ / ±2σ band, the live hit rate
 of the published call, options IV (cheap / fair / rich) and the news, for US stocks, ETFs and indices. It is the [KATY app](https://apps.apple.com/us/app/katy-charts-that-forecast/id6743690109)'s

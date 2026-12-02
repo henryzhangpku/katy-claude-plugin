@@ -12,6 +12,11 @@
       "name": "katy",
       "source": "./plugins/katy",
       "description": "KATY's AI price forecast in Claude: chart, model path, calibrated band, live hit rate, options IV and news. Read-only."
+    },
+    {
+      "name": "fst",
+      "source": "./plugins/fst",
+      "description": "FST's read in Claude: the lean, each signal family's call and track record, Open in FST. Read-only."
     }
   ]
 }

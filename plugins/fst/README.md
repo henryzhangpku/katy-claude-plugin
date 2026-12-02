@@ -1,0 +1,38 @@
+# FST for Claude
+
+FST's read inside Claude: ask what FST, QuantSignals' trading agent, makes of a US stock or ETF. Claude shows FST's
+card: the lean FST would trade (bullish or bearish, or no lean and why), which signal families agree, each family's
+current call with its age (QS Research, QS Strategist, FST Trader), each family's public track record (hit rate,
+average win and loss, expectancy, n, window), and an Open in FST link. It is the FST Agent Chrome extension's panel,
+in a conversation.
+
+**Read-only, information only, not financial advice.** Claude never places an order; Open in FST names the ticker
+only and prefills `/trade <ticker>` in FST.
+
+## Use
+
+```
+/fst AMD
+/fst NVDA
+```
+
+Or ask: "what's FST's read on TSLA?", "how good are QuantSignals' signals?".
+
+## Install
+
+```
+/plugin marketplace add henryzhangpku/katy-claude-plugin
+/plugin install fst@quantsignals
+```
+
+Then `/mcp` → `plugin:fst:fst` → Authenticate, and sign in with your QuantSignals account (Discord, Google, Apple or
+email). A free account sees the track records; QS Premium or Gold adds FST's read and every family's call.
+
+## Documentation
+
+https://research.quantsignals.xyz/claude/fst
+
+## Privacy
+
+The plugin sends the tickers you ask about and your sign-in token to research.quantsignals.xyz, nothing else.
+Privacy policy: https://quantsignals.xyz/privacy-policy
