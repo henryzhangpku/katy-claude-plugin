@@ -2,7 +2,7 @@
 
 This marketplace (`quantsignals`) holds two plugins: **KATY** (`plugins/katy`, forecasts and charts) and **FST**
 (`plugins/fst`, FST's read on a ticker). Install either with `/plugin install katy@quantsignals` or
-`/plugin install fst@quantsignals`.
+`/plugin install fst-agent@quantsignals`.
 
 ## KATY for Claude
 

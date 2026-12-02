@@ -38,6 +38,6 @@ Rules:
 
 ## Errors
 
-- Not connected or unauthorized: the user signs in with `/mcp` → `plugin:fst:fst` → Authenticate (in the Claude app:
+- Not connected or unauthorized: the user signs in with `/mcp` → `plugin:fst-agent:fst` → Authenticate (in the Claude app:
   Settings → Connectors → FST).
 - `invalid_ticker` / `crypto_not_available`: ask for a US stock or ETF ticker.

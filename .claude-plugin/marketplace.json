@@ -14,7 +14,7 @@
       "description": "KATY's AI price forecast in Claude: chart, model path, calibrated band, live hit rate, options IV and news. Read-only. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it."
     },
     {
-      "name": "fst",
+      "name": "fst-agent",
       "source": "./plugins/fst",
       "description": "FST's read in Claude: the lean, each signal family's call and track record, Open in FST. Read-only. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it."
     }

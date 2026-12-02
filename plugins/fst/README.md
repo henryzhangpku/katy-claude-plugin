@@ -22,10 +22,10 @@ Or ask: "what's FST's read on TSLA?", "how good are QuantSignals' signals?".
 
 ```
 /plugin marketplace add henryzhangpku/katy-claude-plugin
-/plugin install fst@quantsignals
+/plugin install fst-agent@quantsignals
 ```
 
-Then `/mcp` → `plugin:fst:fst` → Authenticate, and sign in with your QuantSignals account (Discord, Google, Apple or
+Then `/mcp` → `plugin:fst-agent:fst` → Authenticate, and sign in with your QuantSignals account (Discord, Google, Apple or
 email). A free account sees the track records; QS Premium or Gold adds FST's read and every family's call.
 
 ## Documentation

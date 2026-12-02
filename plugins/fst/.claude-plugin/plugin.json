@@ -1,7 +1,7 @@
 {
-  "name": "fst",
+  "name": "fst-agent",
   "displayName": "FST",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "FST's read in Claude: the lean QuantSignals' trading agent would trade on a US stock or ETF (or why not), each signal family's call and public track record, and a link into FST. Read-only. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
   "author": {
     "name": "QuantSignals",
