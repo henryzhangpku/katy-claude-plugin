@@ -1,7 +1,7 @@
 {
   "name": "katy",
   "displayName": "KATY",
-  "version": "0.4.4",
+  "version": "0.4.5",
   "description": "KATY's AI price forecast in Claude: the chart, the model path with its calibrated band, the live hit rate, options IV and the news, for US stocks, ETFs and indices; and your own trades and P&L, FST vs manual. Read-only. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
   "author": {
     "name": "QuantSignals",

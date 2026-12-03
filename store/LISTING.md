@@ -55,8 +55,10 @@ validating and submitting work while it is private).
 - API: our own (first-party), served from research.quantsignals.xyz.
 - Personal data: the QuantSignals account id and email from sign-in, the plan tier, a hashed connection token, the
   client that connected and when it was last used. The "My" tools read the signed-in member's own trade records from
-  their QuantSignals-connected accounts at request time (cached five minutes in memory, not stored). No conversation
-  content is stored.
+  their QuantSignals-connected accounts at request time, read-only (cached five minutes in memory, not
+  stored). Each read is authorised by a short-lived (two-minute), single-use assertion made from that member's
+  own sign-in, so the trade records of one member can never be read for another. No conversation content is
+  stored.
 - Third-party sending: none from the connector. (Market data comes into our servers from licensed vendors; nothing
   about the user goes out.)
 - Retention: access tokens one hour; a connection lasts up to 30 days, then the person signs in again; revoked on
