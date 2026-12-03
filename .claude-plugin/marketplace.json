@@ -16,7 +16,7 @@
     {
       "name": "fst-agent",
       "source": "./plugins/fst",
-      "description": "FST's read in Claude: the lean, each signal family's call and track record, Open in FST. Read-only. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it."
+      "description": "FST's read in Claude: the lean, each signal family's call and track record, Open in FST. Read-only. FST's read needs QS Premium or Gold; a free account sees the track records. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it."
     }
   ]
 }

@@ -8,7 +8,7 @@ chart and the KATY TradingView extension's panel, in a conversation.
 candles, the forward path from the model's "now", the ±1σ / ±2σ band, the dashed backtest line and the call, as the
 extension draws it on TradingView. In Claude Code's terminal you get the numbers and a link to the full chart.
 
-**Read-only, information only, not financial advice.** No orders, no runs, no writes. Every tool is a read on QS Research's MCP server
+**Read-only, information only, not personal investment advice.** No orders, no runs, no writes. Every tool is a read on QS Research's MCP server
 (`https://research.quantsignals.xyz/mcp`).
 
 ## Use
@@ -35,10 +35,10 @@ QS Discord) and press **Allow**. In the Claude app, connect **QS Research** unde
 
 - **Free account:** KATY's chart with its backtest and live track record, options IV and the news. Today's call is
   for members, with links to the KATY app and the QS Discord.
-- **KATY Premium or QS Premium/Gold:** the full forecast (call, path, band) and the rest of QS Research's read-only
-  tools. Upgraded? Disconnect and connect again.
+- **KATY Premium or QS Premium/Gold:** the full forecast (call, path, band).
+  Upgraded? Disconnect and connect again.
 
-Read-only: no orders, no broker access, no changes to your account. Disconnect from `/mcp` or the connector settings.
+Read-only: it cannot place, change or cancel an order and changes nothing in your account. The My trades tools read your own closed trades and P&L only when you ask. Disconnect from `/mcp` or the connector settings.
 
 ## What's inside
 

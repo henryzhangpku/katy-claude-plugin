@@ -3,7 +3,7 @@
 Two submissions in the developer portal (claude.ai/directory/manage → Submit new), in this order, then pair them:
 
 1. **MCP connector**: QS Research (the remote server, with the KATY chart card).
-2. **Plugin bundle**: this repository, plugin folder `/` (the repo root), branch `main`.
+2. **Plugin bundle**: this repository, plugin folder `plugins/katy`, branch `main`.
 
 Before either: the end-to-end sign-in test (section 5), and this repository made **public** (publishing needs it;
 validating and submitting work while it is private).
@@ -47,8 +47,8 @@ validating and submitting work while it is private).
 >   Kalshi), each marked FST (QS automation opened it) or manual, and the P&L of each side.
 >
 > Sign in with Discord, Google, Apple or email. A free account shows the chart, backtest and track record; KATY
-> Premium and QS Premium/Gold members also see today's call. Nothing here places orders, connects a broker or changes
-> your account. Information only, not financial advice; KATY's line is a model path, not a price target.
+> Premium and QS Premium/Gold members also see today's call. Nothing here places, changes or cancels an order or changes
+> your account. Information only, not personal investment advice; KATY's line is a model path, not a price target.
 
 **Data handling**
 
@@ -87,9 +87,9 @@ no conversation data collected; public docs at /claude.
 | Field | Value |
 |---|---|
 | Repository | `henryzhangpku/katy-claude-plugin` (public before publishing) |
-| Plugin path | `/` |
+| Plugin path | `plugins/katy` |
 | Branch | `main` |
-| Name / version | `katy` / `0.4.0` (raise `version` with every release) |
+| Name / version | `katy` (raise `version` in `plugins/katy/.claude-plugin/plugin.json` with every release) |
 | Pair with | the QS Research connector above |
 
 Data handling step: same answers as the connector. The plugin itself runs nothing locally: one slash command, one
@@ -108,9 +108,8 @@ emails asking for test access (Verified review).
 ## 4. After it is live
 
 - Server changes (tools, card, sign-in) are live for everyone on deploy; no resubmission.
-- Plugin changes: bump `version` in `.claude-plugin/plugin.json`, push, submit the new version in the portal.
-- Usage: `GET https://research.quantsignals.xyz/api/v1/mcp-oauth/stats` with the service key (people connected,
-  premium, active in the last 24 h).
+- Plugin changes: bump `version` in the plugin's `plugin.json` and push. The portal picks the commit up within about
+  6 hours as a new version; request publishing on it.
 
 ## 5. End-to-end test (before submitting)
 

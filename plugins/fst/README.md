@@ -6,7 +6,7 @@ current call with its age (QS Research, QS Strategist, FST Trader), each family'
 average win and loss, expectancy, n, window), and an Open in FST link. It is the FST Agent Chrome extension's panel,
 in a conversation.
 
-**Read-only, information only, not financial advice.** Claude never places an order; Open in FST names the ticker
+**Read-only, information only, not personal investment advice.** Claude never places an order; Open in FST names the ticker
 only and prefills `/trade <ticker>` in FST.
 
 ## Use

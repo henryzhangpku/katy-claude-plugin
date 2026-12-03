@@ -32,8 +32,8 @@ Same two-part shape as KATY: the **FST connector** first, then the **FST plugin 
 > • Signal track records: every family's public record and how it is counted.
 >
 > Sign in with Discord, Google, Apple or email. A free account sees the track records; QS Premium and Gold members
-> also see FST's read and every family's call. Nothing here places orders or connects a broker; Open in FST only names
-> the ticker. Information only, not financial advice.
+> also see FST's read and every family's call. Nothing here places, changes or cancels an order; Open in FST only names
+> the ticker. Information only, not personal investment advice.
 
 **Use cases / example prompts**
 
@@ -45,7 +45,7 @@ Same two-part shape as KATY: the **FST connector** first, then the **FST plugin 
 
 **Data handling**: own API; no health data; no sponsored content (the free card links to our own Discord and plans).
 
-**Reviewer note**: read-only finance information, "not financial advice" in every tool and on the card; no crypto;
+**Reviewer note**: read-only finance information, "not personal investment advice" and the positions disclosure in every tool and on the card; US stocks, ETFs and their options only;
 Open in FST passes the ticker only and never opens an order ticket; a Premium test account is available on request.
 
 **Screenshots**: `store/fst/screenshots/1-amd-read.png`, `2-free-account.png`.

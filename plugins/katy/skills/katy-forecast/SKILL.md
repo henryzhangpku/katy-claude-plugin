@@ -16,6 +16,8 @@ starts a run and never trades.
 | `qs_research_katy_forecast` (`symbol`, `timeframe` hour/day, `path_points`) | the panel: call, path end, band, hit rate, as-of |
 | `qs_research_options_iv` (`symbol`) | options cheap / fair / rich: IV vs realized vol, expiry, DTE |
 | `qs_research_news` (`symbol`, `days`, `limit`) | headlines read for holders (good / bad / unclear), ranked by impact |
+| `qs_research_my_trades` (`since`, `until`, `market`, `source`, `venue`, `limit`) | the signed-in member's own closed trades, each marked fst / manual / unknown |
+| `qs_research_my_pnl` (`since`, `until`, `market`, `venue`) | their P&L split by source (FST vs manual) and market |
 
 Call the independent tools in parallel. Coverage: US stocks, ETFs and indices (`SPX` is read through SPY and drawn on
 the index's scale). Crypto and futures are not available here; say so if asked.
@@ -55,6 +57,20 @@ Rules, from the KATY app and extension:
 - Information only, not personal investment advice (give the tool's `disclaimer` once when you give a call;
   QuantSignals is not paid to promote what it covers and may hold positions in it). Never give advice, a position size or
   an order.
+
+## Your own trades (My trades, My P&L)
+
+Use these only when the person asks about their own trades or P&L. They read that person's records, read-only.
+
+- `status: "loading"`: say the first read takes a little longer and ask again after `retry_after_seconds`. Do not
+  report it as "no trades".
+- A `message` in the result (no broker connected): give it as it is, with its link. Do not present FST's own public
+  record as the person's trades.
+- Read `coverage` and `notes` before summarising: say which accounts are included and which are not (some linked
+  brokers' history is not readable yet). Never fill a gap with a guess.
+- Sources: **fst** means QuantSignals' automation opened it, **manual** means the person did, **unknown** means the
+  app recorded no source. Fees and funding are included where the result says so; say when a figure is estimated.
+- Report what happened. Do not judge the person's trading, suggest a next trade or project the P&L forward.
 
 ## Errors
 
