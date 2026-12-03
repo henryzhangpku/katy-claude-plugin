@@ -60,7 +60,7 @@ https://research.quantsignals.xyz/claude
 
 ## Privacy
 
-The plugin sends the symbols you ask about and your token to research.quantsignals.xyz, nothing else.
+The plugin sends the symbols you ask about and your sign-in token to research.quantsignals.xyz, nothing else. Signed in, the My trades tools read your own closed trades and P&L from the accounts you connected to QuantSignals, read-only, live at request time (held in memory for five minutes, never stored); they can only read your own account.
 Privacy policy: https://quantsignals.xyz/privacy-policy
 
 ## Disclosure
