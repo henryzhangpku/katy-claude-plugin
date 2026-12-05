@@ -34,7 +34,8 @@
         ],
         "logo": "./assets/icon.png",
         "composerIcon": "./assets/icon.png",
-        "supportURL": "https://discord.gg/quantsignals"
+        "supportURL": "https://discord.gg/quantsignals",
+        "termsOfServiceURL": "https://quantsignals.xyz/terms-of-service"
       }
     }
   }
