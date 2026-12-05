@@ -9,12 +9,19 @@
   },
   "homepage": "https://research.quantsignals.xyz/claude",
   "repository": "https://github.com/henryzhangpku/katy-claude-plugin",
-  "keywords": ["trading", "forecast", "stocks", "options", "katy", "quantsignals"],
+  "keywords": [
+    "trading",
+    "forecast",
+    "stocks",
+    "options",
+    "katy",
+    "quantsignals"
+  ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "KATY",
-        "shortDescription": "KATY's AI price forecast for US stocks, ETFs and indices. Read-only.",
+        "shortDescription": "AI price forecasts, read-only",
         "longDescription": "KATY's AI price forecast: the call, the model path with its calibrated ±1σ / ±2σ band, the live hit rate of the published call, options IV (cheap / fair / rich) and the news, for US stocks, ETFs and indices. Signed in, your own closed trades and P&L, FST vs manual. Read-only: no orders, no runs, no writes. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
         "developerName": "QuantSignals",
         "category": "Finance",
@@ -26,7 +33,8 @@
           "Are AMD options cheap or rich?"
         ],
         "logo": "./assets/icon.png",
-        "composerIcon": "./assets/icon.png"
+        "composerIcon": "./assets/icon.png",
+        "supportURL": "https://discord.gg/quantsignals"
       }
     }
   }

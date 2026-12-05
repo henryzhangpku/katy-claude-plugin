@@ -9,12 +9,19 @@
   },
   "homepage": "https://research.quantsignals.xyz/claude/fst",
   "repository": "https://github.com/henryzhangpku/katy-claude-plugin",
-  "keywords": ["trading", "stocks", "options", "signals", "fst", "quantsignals"],
+  "keywords": [
+    "trading",
+    "stocks",
+    "options",
+    "signals",
+    "fst",
+    "quantsignals"
+  ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "FST",
-        "shortDescription": "FST's read on a US stock or ETF: the lean, each signal family's call and track record. Read-only.",
+        "shortDescription": "FST's read on a ticker",
         "longDescription": "FST's read: the lean QuantSignals' trading agent would trade on a US stock or ETF (or why it has none), which signal families agree, each family's current call and public track record, and a link into FST. Read-only: it never trades. FST's read needs QS Premium or Gold; a free account sees the track records. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
         "developerName": "QuantSignals",
         "category": "Finance",
@@ -26,7 +33,8 @@
           "How good are QuantSignals' signals?"
         ],
         "logo": "./assets/icon.png",
-        "composerIcon": "./assets/icon.png"
+        "composerIcon": "./assets/icon.png",
+        "supportURL": "https://discord.gg/quantsignals"
       }
     }
   }
