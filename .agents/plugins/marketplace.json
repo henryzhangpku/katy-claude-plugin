@@ -1,0 +1,20 @@
+{
+  "name": "quantsignals",
+  "interface": {
+    "displayName": "QuantSignals"
+  },
+  "plugins": [
+    {
+      "name": "katy",
+      "source": { "source": "local", "path": "./plugins/katy" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Finance"
+    },
+    {
+      "name": "fst-agent",
+      "source": { "source": "local", "path": "./plugins/fst" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Finance"
+    }
+  ]
+}

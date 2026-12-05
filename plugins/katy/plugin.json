@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "katy",
+  "version": "0.4.6",
+  "description": "KATY's AI price forecast: the chart, the model path with its calibrated band, the live hit rate, options IV and the news, for US stocks, ETFs and indices; and your own trades and P&L, FST vs manual. Read-only. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
+  "author": {
+    "name": "QuantSignals",
+    "url": "https://research.quantsignals.xyz"
+  },
+  "homepage": "https://research.quantsignals.xyz/claude",
+  "repository": "https://github.com/henryzhangpku/katy-claude-plugin",
+  "keywords": ["trading", "forecast", "stocks", "options", "katy", "quantsignals"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "KATY",
+        "shortDescription": "KATY's AI price forecast for US stocks, ETFs and indices. Read-only.",
+        "longDescription": "KATY's AI price forecast: the call, the model path with its calibrated ±1σ / ±2σ band, the live hit rate of the published call, options IV (cheap / fair / rich) and the news, for US stocks, ETFs and indices. Signed in, your own closed trades and P&L, FST vs manual. Read-only: no orders, no runs, no writes. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
+        "developerName": "QuantSignals",
+        "category": "Finance",
+        "websiteURL": "https://research.quantsignals.xyz/claude",
+        "privacyPolicyURL": "https://quantsignals.xyz/privacy-policy",
+        "defaultPrompt": [
+          "What does KATY say about NVDA?",
+          "KATY's daily forecast for SPX",
+          "Are AMD options cheap or rich?"
+        ],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      }
+    }
+  }
+}

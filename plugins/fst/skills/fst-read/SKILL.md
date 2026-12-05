@@ -39,5 +39,6 @@ Rules:
 ## Errors
 
 - Not connected or unauthorized: the user signs in with `/mcp` → `plugin:fst-agent:fst` → Authenticate (in the Claude app:
-  Settings → Connectors → FST).
+  Settings → Connectors → FST). In Codex, sign in when Codex asks (installing from `/plugins`, or from `/mcp`); in Gemini CLI,
+  run `/mcp auth fst`.
 - `invalid_ticker` / `crypto_not_available`: ask for a US stock or ETF ticker.

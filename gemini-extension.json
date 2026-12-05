@@ -1,0 +1,16 @@
+{
+  "name": "quantsignals",
+  "version": "0.1.0",
+  "description": "KATY's AI price forecast and FST's read for US stocks, ETFs and indices. Read-only. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "qs-research": {
+      "type": "http",
+      "url": "https://research.quantsignals.xyz/mcp"
+    },
+    "fst": {
+      "type": "http",
+      "url": "https://research.quantsignals.xyz/mcp/fst"
+    }
+  }
+}
