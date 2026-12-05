@@ -75,5 +75,7 @@ Use these only when the person asks about their own trades or P&L. They read tha
 ## Errors
 
 - Not connected or unauthorized: the user signs in with `/mcp` → plugin:katy:qs-research → Authenticate (in the
-  Claude app: Settings → Connectors → QS Research). Any QuantSignals account works; a free one is enough to start.
+  Claude app: Settings → Connectors → QS Research). In Codex, sign in when Codex asks (installing from
+  `/plugins`, or from `/mcp`); in Gemini CLI, run `/mcp auth qs-research`. Any QuantSignals account works; a free
+  one is enough to start.
 - `crypto_not_available` or `futures_unavailable`: say plainly it covers US stocks, ETFs and indices here.

@@ -1,0 +1,30 @@
+name: ports
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Gemini copies match the plugins
+        run: python3 scripts/sync_ports.py --check
+      - name: Manifests parse, versions agree
+        run: |
+          python3 - <<'PY'
+          import json
+          for p in ["katy", "fst"]:
+              claude = json.load(open(f"plugins/{p}/.claude-plugin/plugin.json"))
+              codex = json.load(open(f"plugins/{p}/plugin.json"))
+              json.load(open(f"plugins/{p}/mcp.json"))
+              assert claude["name"] == codex["name"], p
+              assert claude["version"] == codex["version"], f"{p}: bump plugins/{p}/plugin.json with .claude-plugin"
+              assert not __import__("os").path.exists(f"plugins/{p}/.mcp.json"), "a .mcp.json would double the server in Claude"
+          json.load(open(".agents/plugins/marketplace.json"))
+          json.load(open("gemini-extension.json"))
+          print("ok")
+          PY

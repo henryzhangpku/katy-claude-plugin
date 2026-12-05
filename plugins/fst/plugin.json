@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fst-agent",
+  "version": "0.1.3",
+  "description": "FST's read: the lean QuantSignals' trading agent would trade on a US stock or ETF (or why not), each signal family's call and public track record, and a link into FST. Read-only. FST's read needs QS Premium or Gold; a free account sees the track records. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
+  "author": {
+    "name": "QuantSignals",
+    "url": "https://quantsignals.xyz"
+  },
+  "homepage": "https://research.quantsignals.xyz/claude/fst",
+  "repository": "https://github.com/henryzhangpku/katy-claude-plugin",
+  "keywords": ["trading", "stocks", "options", "signals", "fst", "quantsignals"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "FST",
+        "shortDescription": "FST's read on a US stock or ETF: the lean, each signal family's call and track record. Read-only.",
+        "longDescription": "FST's read: the lean QuantSignals' trading agent would trade on a US stock or ETF (or why it has none), which signal families agree, each family's current call and public track record, and a link into FST. Read-only: it never trades. FST's read needs QS Premium or Gold; a free account sees the track records. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
+        "developerName": "QuantSignals",
+        "category": "Finance",
+        "websiteURL": "https://research.quantsignals.xyz/claude/fst",
+        "privacyPolicyURL": "https://quantsignals.xyz/privacy-policy",
+        "defaultPrompt": [
+          "What would FST do on AMD?",
+          "Do QuantSignals' signals agree on TSLA?",
+          "How good are QuantSignals' signals?"
+        ],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      }
+    }
+  }
+}
