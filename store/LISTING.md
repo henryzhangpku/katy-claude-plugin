@@ -16,7 +16,7 @@ validating and submitting work while it is private).
 |---|---|
 | Server URL | `https://research.quantsignals.xyz/mcp` |
 | Server name (≤100) | QS Research: KATY forecasts |
-| One-liner (≤200) | KATY's AI price forecast for US stocks, ETFs and indices, with KATY's chart, calibrated band and live hit rate, plus options IV and news. Read-only. |
+| One-liner (≤200) | KATY's AI price forecast for US stocks, ETFs and indices: chart, calibrated band and live track record, plus options IV and news. Read-only. Not personal investment advice. |
 | Categories (1–5) | Finance · Data & Analytics · Research |
 | Documentation URL | https://research.quantsignals.xyz/claude |
 | Privacy policy URL | https://quantsignals.xyz/privacy-policy |
@@ -34,8 +34,8 @@ validating and submitting work while it is private).
 > KATY is QuantSignals' AI price-forecast model. Connect your QuantSignals account and ask Claude for KATY's read on
 > any US stock, ETF or index. Claude shows KATY's chart right in the conversation: the recent candles, KATY's
 > forward model path from the latest bar, a ±1σ / ±2σ band sized from KATY's own backtest error and calibrated on
-> live outcomes, the backtest line, and the live hit rate of KATY's published calls, so you can judge the call
-> yourself.
+> live outcomes, the backtest line (marked as a backtest), and the live record of every published KATY call since
+> June 29, 2026, scored after trading costs against SPY, so you can judge the call yourself.
 >
 > Five read-only tools:
 > • KATY price forecast: the call (BUY, SELL or NEUTRAL), expected move, where the path ends and when, the band and
@@ -48,7 +48,9 @@ validating and submitting work while it is private).
 >
 > Sign in with Discord, Google, Apple or email. A free account shows the chart, backtest and track record; KATY
 > Premium and QS Premium/Gold members also see today's call. Nothing here places, changes or cancels an order or changes
-> your account. Information only, not personal investment advice; KATY's line is a model path, not a price target.
+> your account. KATY's line is a model path, not a price target.
+>
+> Not personal investment advice: the same read goes to every user and does not consider anyone's own situation. QuantSignals is not paid by any company to promote the securities it covers; QuantSignals, its owner or staff may hold positions in securities KATY and FST cover. Past results, live or backtested, do not guarantee future results.
 
 **Data handling**
 

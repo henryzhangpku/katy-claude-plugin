@@ -24,8 +24,9 @@ Same two-part shape as KATY: the **FST connector** first, then the **FST plugin 
 > FST is QuantSignals' trading agent. Connect your QuantSignals account and ask Claude what FST makes of any US stock
 > or ETF. Claude shows FST's card: the lean FST would trade (bullish or bearish, or no lean and the reason, such as
 > waiting for a second signal family to agree), which families agree, each family's current call and its age (QS
-> Research's rating, QS Strategist's options-flow read, FST Trader's options strategy), and each family's public track
-> record: hit rate, average win and loss, expectancy, n and window.
+> Research's rating, QS Strategist's options-flow read, FST Trader's options strategy), and each family's live public
+> track record since mid-2026: hit rate, average win and loss, expectancy, n and window, measured on the next day's
+> move before trading costs.
 >
 > Two read-only tools:
 > • FST's read on a ticker, with the card.
@@ -33,7 +34,9 @@ Same two-part shape as KATY: the **FST connector** first, then the **FST plugin 
 >
 > Sign in with Discord, Google, Apple or email. A free account sees the track records; QS Premium and Gold members
 > also see FST's read and every family's call. Nothing here places, changes or cancels an order; Open in FST only names
-> the ticker. Information only, not personal investment advice.
+> the ticker.
+>
+> Not personal investment advice: the same read goes to every user and does not consider anyone's own situation. QuantSignals is not paid by any company to promote the securities it covers; QuantSignals, its owner or staff may hold positions in securities KATY and FST cover. Past results, live or backtested, do not guarantee future results.
 
 **Use cases / example prompts**
 
