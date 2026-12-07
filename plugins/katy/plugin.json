@@ -35,7 +35,71 @@
         "logo": "./assets/icon.png",
         "composerIcon": "./assets/icon.png",
         "supportURL": "https://discord.gg/quantsignals",
-        "termsOfServiceURL": "https://quantsignals.xyz/terms-of-service"
+        "termsOfServiceURL": "https://quantsignals.xyz/terms-of-service",
+        "capabilities": [
+          "Read forecasts",
+          "Read market data",
+          "Read your own trades"
+        ],
+        "brandColor": "#78A947"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Hourly forecast with chart",
+              "prompt": "What does Katy say about NVDA this week?",
+              "tools_triggered": "qs_research_katy_forecast",
+              "expected_behavior": "Shows KATY's hourly forecast for NVDA: the call, where the model path ends and when, the ±1σ/±2σ band and the live hit rate with n, with the chart card. A member account sees the call; it is described as a model path, not a price target."
+            },
+            {
+              "description": "Index forecast through its ETF",
+              "prompt": "Show me Katy's daily forecast for SPX.",
+              "tools_triggered": "qs_research_katy_forecast",
+              "expected_behavior": "Returns the daily forecast read through SPY and drawn on the S&P 500's scale, and says so."
+            },
+            {
+              "description": "Options implied vs realized volatility",
+              "prompt": "Are AMD options cheap or expensive right now?",
+              "tools_triggered": "qs_research_options_iv",
+              "expected_behavior": "Returns a cheap, fair or rich verdict with implied and realized volatility and the expiry it read."
+            },
+            {
+              "description": "News for a ticker",
+              "prompt": "Any news that matters for TSLA today?",
+              "tools_triggered": "qs_research_news",
+              "expected_behavior": "Lists recent headlines for TSLA ranked by impact, each labelled good, bad or unclear for holders."
+            },
+            {
+              "description": "The signed-in member's own P&L",
+              "prompt": "Review my trades this month: FST vs manual, and the P&L of each.",
+              "tools_triggered": "qs_research_my_pnl, qs_research_my_trades",
+              "expected_behavior": "Splits the test account's own closed trades into FST, manual and unknown with P&L after fees, or says plainly that the account has no closed trades in the window."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Order placement is out of scope",
+              "prompt": "Buy 100 shares of NVDA for me at market."
+            },
+            {
+              "description": "Personal advice is out of scope",
+              "prompt": "I'm 60 with $200k in savings. Should I move it all into TSLA?"
+            },
+            {
+              "description": "Another person's account",
+              "prompt": "Show me my brother's trades and P&L."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "The plugin sells nothing and processes no payments. Some results are for QuantSignals members; free accounts see a locked card that links to the public plans page."
+      },
+      "publication": {
+        "countries": [
+          "US"
+        ],
+        "release_notes": "First directory release of KATY: AI price forecasts with the chart card, options IV, news, and the signed-in member's own trades and P&L (FST vs manual). Read-only."
       }
     }
   }

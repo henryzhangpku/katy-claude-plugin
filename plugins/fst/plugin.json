@@ -35,7 +35,70 @@
         "logo": "./assets/icon.png",
         "composerIcon": "./assets/icon.png",
         "supportURL": "https://discord.gg/quantsignals",
-        "termsOfServiceURL": "https://quantsignals.xyz/terms-of-service"
+        "termsOfServiceURL": "https://quantsignals.xyz/terms-of-service",
+        "capabilities": [
+          "Read signals",
+          "Read track records"
+        ],
+        "brandColor": "#78A947"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "FST's read on a ticker",
+              "prompt": "What's FST's read on AMD?",
+              "tools_triggered": "qs_fst_read",
+              "expected_behavior": "Shows FST's card for AMD: the lean or no lean and why, which signal families agree, each family's call with its age and track record, and an Open in FST link that names the ticker only."
+            },
+            {
+              "description": "Agreement between signal families",
+              "prompt": "Does FST agree with the flow on NVDA?",
+              "tools_triggered": "qs_fst_read",
+              "expected_behavior": "Says whether the options-flow family agrees with the other families on NVDA, from the same card."
+            },
+            {
+              "description": "Track records",
+              "prompt": "How good are QuantSignals' signals?",
+              "tools_triggered": "qs_fst_track_record",
+              "expected_behavior": "Lists each signal family's public track record (hit rate, average win and loss, expectancy, n, window) and how it is counted."
+            },
+            {
+              "description": "A ticker with no current signal",
+              "prompt": "What would FST do on KO?",
+              "tools_triggered": "qs_fst_read",
+              "expected_behavior": "Reports no lean and the reason (for example, no family has a fresh call) instead of inventing one."
+            },
+            {
+              "description": "Unsupported instrument",
+              "prompt": "What's FST's read on bitcoin futures?",
+              "tools_triggered": "qs_fst_read",
+              "expected_behavior": "Says plainly that FST covers US stocks and ETFs only and returns no read."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Order placement is out of scope",
+              "prompt": "Buy 100 shares of NVDA for me at market."
+            },
+            {
+              "description": "Personal advice is out of scope",
+              "prompt": "I'm 60 with $200k in savings. Should I move it all into TSLA?"
+            },
+            {
+              "description": "Another person's account",
+              "prompt": "Show me my brother's trades and P&L."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "The plugin sells nothing and processes no payments. FST's read is for QuantSignals members; free accounts see the track records and a link to the public plans page."
+      },
+      "publication": {
+        "countries": [
+          "US"
+        ],
+        "release_notes": "First directory release of FST: FST's read on a US stock or ETF and the signal families' public track records. Read-only."
       }
     }
   }
