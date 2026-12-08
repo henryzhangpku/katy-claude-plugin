@@ -8,7 +8,12 @@
         "com.openai": {
           "auth": {
             "type": "oauth",
-            "client": { "mode": "dcr" }
+            "client": {
+              "mode": "dcr"
+            },
+            "authorizationUrl": "https://research.quantsignals.xyz/oauth/authorize",
+            "tokenUrl": "https://research.quantsignals.xyz/oauth/token",
+            "registrationUrl": "https://research.quantsignals.xyz/oauth/register"
           }
         }
       }
