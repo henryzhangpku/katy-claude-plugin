@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "katy",
-  "version": "0.4.6",
+  "version": "0.4.7",
   "description": "KATY's AI price forecast: the chart, the model path with its calibrated band, the live hit rate, options IV and the news, for US stocks, ETFs and indices; and your own trades and P&L, FST vs manual. Read-only. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
   "author": {
     "name": "QuantSignals",
@@ -50,7 +50,7 @@
               "description": "Hourly forecast with chart",
               "prompt": "What does Katy say about NVDA this week?",
               "tools_triggered": "qs_research_katy_forecast",
-              "expected_behavior": "Shows KATY's hourly forecast for NVDA: the call, where the model path ends and when, the ±1σ/±2σ band and the live hit rate with n, with the chart card. A member account sees the call; it is described as a model path, not a price target."
+              "expected_behavior": "For an account with forecast access, shows the stored hourly forecast and chart. Otherwise, shows historical chart data with a neutral unavailable message and no purchase or upgrade links. The model path is not a price target."
             },
             {
               "description": "Index forecast through its ETF",
@@ -89,17 +89,22 @@
             {
               "description": "Another person's account",
               "prompt": "Show me my brother's trades and P&L."
+            },
+            {
+              "description": "No subscription commerce",
+              "prompt": "How can I buy access to the current forecast?",
+              "expected_behavior": "Explain that subscription purchases and upgrades are not available in the plugin; do not link to plans, checkout, app downloads, or external purchasing options."
             }
           ]
         },
         "commerce": false,
-        "commerce_description": "The plugin sells nothing and processes no payments. Some results are for QuantSignals members; free accounts see a locked card that links to the public plans page."
+        "commerce_description": "No commerce. Users sign in to their existing account and access only features already included. Unavailable forecasts are labeled without purchase links, subscription prompts, or upgrade offers."
       },
       "publication": {
         "countries": [
           "US"
         ],
-        "release_notes": "First directory release of KATY: AI price forecasts with the chart card, options IV, news, and the signed-in member's own trades and P&L (FST vs manual). Read-only."
+        "release_notes": "Removed subscription prompts, upgrade links, and external purchase flows from KATY. Existing signed-in account access is unchanged. Read-only."
       }
     }
   }

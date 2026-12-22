@@ -12,12 +12,11 @@ read on a ticker). The same tools, skills and rules run in three places:
 ## KATY for Claude
 
 KATY's AI price forecast inside Claude: the call, the model path with its calibrated ±1σ / ±2σ band, the live hit rate
-of the published call, options IV (cheap / fair / rich) and the news, for US stocks, ETFs and indices. It is the [KATY app](https://apps.apple.com/us/app/katy-charts-that-forecast/id6743690109)'s
-chart and the KATY TradingView extension's panel, in a conversation.
+of the published call, options IV (cheap / fair / rich) and the news, for US stocks, ETFs and indices. It is the KATY chart and the KATY TradingView extension's panel, in a conversation.
 
 **The chart.** In the Claude app (claude.ai, desktop, Cowork) the forecast comes with KATY's chart inline: the
 candles, the forward path from the model's "now", the ±1σ / ±2σ band, the dashed backtest line and the call, as the
-extension draws it on TradingView. In Claude Code's terminal you get the numbers and a link to the full chart.
+extension draws it on TradingView. In Claude Code's terminal you get the numbers and as-of time.
 
 **Read-only, information only, not personal investment advice.** No orders, no runs, no writes. Every tool is a read on QS Research's MCP server
 (`https://research.quantsignals.xyz/mcp`).
@@ -44,10 +43,9 @@ Then connect your QuantSignals account: run `/mcp`, pick **plugin:katy:qs-resear
 QuantSignals page opens; sign in with Discord, Google, Apple or email (the same account as the KATY app, FST and the
 QS Discord) and press **Allow**. In the Claude app, connect **QS Research** under Settings → Connectors the same way.
 
-- **Free account:** KATY's chart with its backtest and live track record, options IV and the news. Today's call is
-  for members, with links to the KATY app and the QS Discord.
-- **KATY Premium or QS Premium/Gold:** the full forecast (call, path, band).
-  Upgraded? Disconnect and connect again.
+- Historical chart data, backtest, track record, options IV and news are available. The current forecast and band
+  are shown only when included in the signed-in account's existing access; otherwise they are marked unavailable.
+- The connector does not offer subscription purchases, plan selection, or upgrades.
 
 Read-only: it cannot place, change or cancel an order and changes nothing in your account. The My trades tools read your own closed trades and P&L only when you ask. Disconnect from `/mcp` or the connector settings.
 
@@ -110,8 +108,7 @@ and the `/katy <symbol> [hour|day]` and `/fst <ticker>` commands. Sign in from G
 (KATY) and `/mcp auth fst` (FST): a QuantSignals page opens; sign in and press **Allow**. Update with
 `gemini extensions update quantsignals`.
 
-Same plans everywhere: a free account sees the charts' track records, options IV and news; KATY Premium or QS
-Premium/Gold sees today's call. Upgraded? Sign in again.
+Results reflect the existing signed-in account access. KATY reports unavailable forecasts without purchase prompts.
 
 ## Documentation
 
