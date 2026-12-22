@@ -28,3 +28,19 @@ jobs:
           json.load(open("gemini-extension.json"))
           print("ok")
           PY
+      - name: KATY submission has no purchasing flow
+        run: |
+          sh scripts/build_openai_zips.sh
+          python3 - <<'PYTEST'
+          import json, zipfile
+          from pathlib import Path
+          manifest = json.load(open('plugins/katy/plugin.json'))
+          with zipfile.ZipFile(Path('dist') / f"openai-katy-{manifest['version']}.zip") as bundle:
+              review = manifest['extensions']['com.openai']['review']
+              assert review['commerce'] is False
+              assert any(t['description'] == 'No subscription commerce' for t in review['test_cases']['negative'])
+              for name in ('plugin.json', 'README.md', 'skills/katy-forecast/SKILL.md'):
+                  content = bundle.read(name).decode().lower()
+                  for forbidden in ('https://quantsignals.xyz/pricing', 'https://apps.apple.com', 'links to the public plans page', 'offer the `teaser` links', 'upgraded?'):
+                      assert forbidden not in content, (name, forbidden)
+          PYTEST
