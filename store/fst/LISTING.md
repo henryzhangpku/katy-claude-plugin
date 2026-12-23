@@ -32,9 +32,9 @@ Same two-part shape as KATY: the **FST connector** first, then the **FST plugin 
 > • FST's read on a ticker, with the card.
 > • Signal track records: every family's public record and how it is counted.
 >
-> Sign in with Discord, Google, Apple or email. A free account sees the track records; QS Premium and Gold members
-> also see FST's read and every family's call. Nothing here places, changes or cancels an order; Open in FST only names
-> the ticker.
+> Sign in with Discord, Google, Apple or email. The track records are always available; FST's read and every family's
+> call are shown if included in existing account access. Otherwise the read is marked unavailable without a purchase
+> prompt. Nothing here places, changes or cancels an order; Open in FST only names the ticker.
 >
 > Not personal investment advice: the same read goes to every user and does not consider anyone's own situation. QuantSignals is not paid by any company to promote the securities it covers; QuantSignals, its owner or staff may hold positions in securities KATY and FST cover. Past results, live or backtested, do not guarantee future results.
 
@@ -44,14 +44,15 @@ Same two-part shape as KATY: the **FST connector** first, then the **FST plugin 
 2. Check whether QuantSignals' signals agree on a name: "Does FST agree with the flow on NVDA?"
 3. See how good the signals have been: "How good are QuantSignals' signals?"
 
-**Prerequisites**: a QuantSignals account (free sign-up). FST's read and the calls need QS Premium or Gold.
+**Prerequisites**: a QuantSignals account. FST's read and the calls follow the account's existing access.
 
-**Data handling**: own API; no health data; no sponsored content (the free card links to our own Discord and plans).
+**Data handling**: own API; no health data; no sponsored content; no links to plans, checkout or app downloads.
 
 **Reviewer note**: read-only finance information, "not personal investment advice" and the positions disclosure in every tool and on the card; US stocks, ETFs and their options only;
-Open in FST passes the ticker only and never opens an order ticket; a Premium test account is available on request.
+Open in FST passes the ticker only and never opens an order ticket; a test account with access to FST's read is available on request.
 
-**Screenshots**: `store/fst/screenshots/1-amd-read.png`, `2-free-account.png`.
+**Screenshots**: `store/fst/screenshots/1-amd-read.png`, `2-free-account.png` (retake after the server
+fix is live: the current image shows the old card with its plans and Discord buttons).
 
 ## Plugin bundle
 

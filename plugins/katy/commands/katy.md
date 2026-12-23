@@ -1,5 +1,5 @@
 ---
-description: KATY's forecast for a US stock, ETF or index, with KATY's chart (call, path, band, hit rate, IV, news)
+description: KATY's forecast for a US stock, ETF or index, with KATY's chart (range, path, band, call record, IV, news)
 argument-hint: <symbol> [hour|day]
 ---
 
