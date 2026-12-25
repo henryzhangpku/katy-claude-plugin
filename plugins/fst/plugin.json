@@ -22,7 +22,7 @@
       "interface": {
         "displayName": "FST",
         "shortDescription": "FST's read on a ticker",
-        "longDescription": "FST's read: the lean QuantSignals' trading agent would trade on a US stock or ETF (or why it has none), which signal families agree, each family's current call and public track record, and a link into FST. Read-only: it never trades. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
+        "longDescription": "FST's read: the lean QuantSignals' trading agent would trade on a US stock or ETF (or why it has none), which signal families agree, each family's current call and public track record, and a link into FST. Read-only: it never trades. FST's own trading record is on a paper account: simulated fills, not real money. Signal track records measure the next day's price move before trading costs, not trades. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
         "developerName": "QuantSignals",
         "category": "Finance",
         "websiteURL": "https://research.quantsignals.xyz/claude/fst",
