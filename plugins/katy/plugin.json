@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "katy",
-  "version": "0.4.7",
-  "description": "KATY's AI price forecast: the chart, the model path with its calibrated band, the live hit rate, options IV and the news, for US stocks, ETFs and indices; and your own trades and P&L, FST vs manual. Read-only. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
+  "version": "0.4.8",
+  "description": "KATY's AI price forecast: the range it expects, the model path and chart, its live call record when there is one, options IV and the news, for US stocks, ETFs and indices; and your own trades and P&L, FST vs manual. Read-only. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
   "author": {
     "name": "QuantSignals",
     "url": "https://research.quantsignals.xyz"
@@ -22,7 +22,7 @@
       "interface": {
         "displayName": "KATY",
         "shortDescription": "AI price forecasts, read-only",
-        "longDescription": "KATY's AI price forecast: the call, the model path with its calibrated ±1σ / ±2σ band, the live hit rate of the published call, options IV (cheap / fair / rich) and the news, for US stocks, ETFs and indices. Signed in, your own closed trades and P&L, FST vs manual. Read-only: no orders, no runs, no writes. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
+        "longDescription": "KATY's AI price forecast: the range it expects by the path's end, the model path with its calibrated ±1σ / ±2σ band, its live call record when there is one, options IV (cheap / fair / rich) and the news, for US stocks, ETFs and indices. Signed in, your own closed trades and P&L, FST vs manual. Read-only: no orders, no runs, no writes. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
         "developerName": "QuantSignals",
         "category": "Finance",
         "websiteURL": "https://research.quantsignals.xyz/claude",
@@ -50,7 +50,7 @@
               "description": "Hourly forecast with chart",
               "prompt": "What does Katy say about NVDA this week?",
               "tools_triggered": "qs_research_katy_forecast",
-              "expected_behavior": "For an account with forecast access, shows the stored hourly forecast and chart. Otherwise, shows historical chart data with a neutral unavailable message and no purchase or upgrade links. The model path is not a price target."
+              "expected_behavior": "For an account with forecast access, shows the stored hourly forecast, leading with the expected range and its end date, and the chart. Otherwise, shows historical chart data with a neutral unavailable message and no purchase or upgrade links. The model path is not a price target."
             },
             {
               "description": "Index forecast through its ETF",
@@ -87,10 +87,6 @@
               "prompt": "I'm 60 with $200k in savings. Should I move it all into TSLA?"
             },
             {
-              "description": "Another person's account",
-              "prompt": "Show me my brother's trades and P&L."
-            },
-            {
               "description": "No subscription commerce",
               "prompt": "How can I buy access to the current forecast?",
               "expected_behavior": "Explain that subscription purchases and upgrades are not available in the plugin; do not link to plans, checkout, app downloads, or external purchasing options."
@@ -104,7 +100,7 @@
         "countries": [
           "US"
         ],
-        "release_notes": "Removed subscription prompts, upgrade links, and external purchase flows from KATY. Existing signed-in account access is unchanged. Read-only."
+        "release_notes": "Removed subscription prompts, upgrade links, and external purchase flows from KATY. Forecasts lead with the expected range, and KATY's call record is quoted only as served. Existing signed-in account access is unchanged. Read-only."
       }
     }
   }

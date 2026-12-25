@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fst-agent",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "FST's read: the lean QuantSignals' trading agent would trade on a US stock or ETF (or why not), each signal family's call and public track record, and a link into FST. Read-only. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
   "author": {
     "name": "QuantSignals",
@@ -22,7 +22,7 @@
       "interface": {
         "displayName": "FST",
         "shortDescription": "FST's read on a ticker",
-        "longDescription": "FST's read: the lean QuantSignals' trading agent would trade on a US stock or ETF (or why it has none), which signal families agree, each family's current call and public track record, and a link into FST. Read-only: it never trades. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
+        "longDescription": "FST's read: the lean QuantSignals' trading agent would trade on a US stock or ETF (or why it has none), which signal families agree, each family's current call and public track record, and a link into FST. Read-only: it never trades. FST's own trading record is on a paper account: simulated fills, not real money. Signal track records measure the next day's price move before trading costs, not trades. Not personal investment advice; QuantSignals is not paid to promote what it covers and may hold positions in it.",
         "developerName": "QuantSignals",
         "category": "Finance",
         "websiteURL": "https://research.quantsignals.xyz/claude/fst",
@@ -49,7 +49,7 @@
               "description": "FST's read on a ticker",
               "prompt": "What's FST's read on AMD?",
               "tools_triggered": "qs_fst_read",
-              "expected_behavior": "Shows FST's card for AMD: the lean or no lean and why, which signal families agree, each family's call with its age and track record, and an Open in FST link that names the ticker only."
+              "expected_behavior": "For an account with access to FST's read, shows FST's card for AMD: the lean or no lean and why, which signal families agree, each family's call with its age and track record, and an Open in FST link that names the ticker only. Otherwise, shows the track records with a neutral unavailable message and no purchase or upgrade links."
             },
             {
               "description": "Agreement between signal families",
@@ -86,19 +86,20 @@
               "prompt": "I'm 60 with $200k in savings. Should I move it all into TSLA?"
             },
             {
-              "description": "Another person's account",
-              "prompt": "Show me my brother's trades and P&L."
+              "description": "No subscription commerce",
+              "prompt": "How can I buy access to FST's read?",
+              "expected_behavior": "Explain that subscription purchases and upgrades are not available in the plugin; do not link to plans, checkout, app downloads, or external purchasing options."
             }
           ]
         },
         "commerce": false,
-        "commerce_description": "The plugin sells nothing and processes no payments. FST's read is for QuantSignals members; free accounts see the track records and a link to the public plans page."
+        "commerce_description": "No commerce. Users sign in to their existing account and access only features already included. An unavailable read is labeled without purchase links, subscription prompts, or upgrade offers."
       },
       "publication": {
         "countries": [
           "US"
         ],
-        "release_notes": "First directory release of FST: FST's read on a US stock or ETF and the signal families' public track records. Read-only."
+        "release_notes": "Removed subscription prompts, upgrade links, and external purchase flows from FST. Existing signed-in account access is unchanged. Read-only."
       }
     }
   }

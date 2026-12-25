@@ -26,7 +26,11 @@ Or ask: "what's FST's read on TSLA?", "how good are QuantSignals' signals?".
 ```
 
 Then `/mcp` → `plugin:fst-agent:fst` → Authenticate, and sign in with your QuantSignals account (Discord, Google, Apple or
-email). A free account sees the track records; QS Premium or Gold adds FST's read and every family's call.
+email).
+
+- Every signal family's public track record is available. FST's read and each family's current call are shown only when
+  included in the signed-in account's existing access; otherwise the read is marked unavailable.
+- The connector does not offer subscription purchases, plan selection, or upgrades.
 
 ## Documentation
 

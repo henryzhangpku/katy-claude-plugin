@@ -11,11 +11,12 @@ read on a ticker). The same tools, skills and rules run in three places:
 
 ## KATY for Claude
 
-KATY's AI price forecast inside Claude: the call, the model path with its calibrated ±1σ / ±2σ band, the live hit rate
-of the published call, options IV (cheap / fair / rich) and the news, for US stocks, ETFs and indices. It is the KATY chart and the KATY TradingView extension's panel, in a conversation.
+KATY's AI price forecast inside Claude: the range it expects by the path's end, the model path with its calibrated
+±1σ / ±2σ band, its live call record when there is one, options IV (cheap / fair / rich) and the news, for US stocks,
+ETFs and indices. It is the KATY chart and the KATY TradingView extension's panel, in a conversation.
 
 **The chart.** In the Claude app (claude.ai, desktop, Cowork) the forecast comes with KATY's chart inline: the
-candles, the forward path from the model's "now", the ±1σ / ±2σ band, the dashed backtest line and the call, as the
+candles, the forward path from the model's "now", the ±1σ / ±2σ band, the dashed backtest line and the path's direction, as the
 extension draws it on TradingView. In Claude Code's terminal you get the numbers and as-of time.
 
 **Read-only, information only, not personal investment advice.** No orders, no runs, no writes. Every tool is a read on QS Research's MCP server
@@ -30,7 +31,7 @@ extension draws it on TradingView. In Claude Code's terminal you get the numbers
 ```
 
 Or just ask: "what does Katy say about TSLA this week?", "are AMD options cheap?". The `katy-forecast` skill tells
-Claude how to read and present the forecast (caption, hit rate, index proxy, stale and unavailable cases).
+Claude how to read and present the forecast (range first, caption, call record, index proxy, stale and unavailable cases).
 
 ## Install
 
@@ -83,8 +84,8 @@ Sign in when Codex asks for QS Research (KATY) or FST: a QuantSignals page opens
 shows whether each server is connected.
 
 There are no slash commands in Codex; just ask ("what does KATY say about NVDA?", "what would FST do on AMD?"). The
-`katy-forecast` and `fst-read` skills are the same ones Claude uses. Codex is a terminal: you get the numbers and the
-chart link, no inline card.
+`katy-forecast` and `fst-read` skills are the same ones Claude uses. Codex is a terminal: you get the numbers and
+as-of time (KATY) or the Open in FST link (FST), no inline card.
 
 Older Codex without plugins: add the servers to `~/.codex/config.toml` and sign in with `codex mcp login qs-research`
 (and `codex mcp login fst`):
@@ -108,7 +109,8 @@ and the `/katy <symbol> [hour|day]` and `/fst <ticker>` commands. Sign in from G
 (KATY) and `/mcp auth fst` (FST): a QuantSignals page opens; sign in and press **Allow**. Update with
 `gemini extensions update quantsignals`.
 
-Results reflect the existing signed-in account access. KATY reports unavailable forecasts without purchase prompts.
+Results reflect the existing signed-in account access. KATY reports unavailable forecasts, and FST unavailable reads,
+without purchase prompts.
 
 ## Documentation
 

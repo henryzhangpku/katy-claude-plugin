@@ -29,8 +29,9 @@ Rules:
 - Give each family's track record next to its call when it is there, hit rate first. Around 50% is close to a coin
   flip; say so if asked how good a call is.
 - "No lean" is an answer: give the `why` (for example "waiting: no second family agrees yet").
-- `locked: true` (a free account): show the track records, say FST's read and the calls are for QS Premium and Gold
-  members, and offer the `teaser` links once (`discord`, `plans`). Never guess the held-back read.
+- `locked: true`: show the available track records; explain that FST's read is unavailable with this account's
+  access. Never infer the held-back read or calls, or hint at their direction.
+  Do not offer plans, upgrades, purchases, checkout, app downloads or external purchase links, including when asked.
 - Information only, not personal investment advice (give the tool's `disclaimer` once when you give a call;
   QuantSignals is not paid to promote what it covers and may hold positions in it). Never give a position size or an order; to act, the person opens FST
   (`open_in_fst`), which only prefills the ticker.
