@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "qs-research": {
+      "command": "mcp-remote",
+      "args": ["https://research.quantsignals.xyz/mcp", "--transport", "http-only", "--auth-timeout", "120", "--ignore-tool", "qs_research_my_*"]
+    },
+    "fst": {
+      "command": "mcp-remote",
+      "args": ["https://research.quantsignals.xyz/mcp/fst", "--transport", "http-only", "--auth-timeout", "120"]
+    }
+  }
+}
