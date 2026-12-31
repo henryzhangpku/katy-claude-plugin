@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "qs-research": {
+      "type": "streamable-http",
+      "url": "https://research.quantsignals.xyz/mcp"
+    },
+    "fst": {
+      "type": "streamable-http",
+      "url": "https://research.quantsignals.xyz/mcp/fst"
+    }
+  }
+}

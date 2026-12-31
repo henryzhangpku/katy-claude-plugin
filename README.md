@@ -114,6 +114,8 @@ Results reflect the existing signed-in account access. KATY reports unavailable 
 
 https://research.quantsignals.xyz/claude
 
+For self-hosted AI models and local tool-capable agents, see the [QS Local AI setup](local-ai/README.md).
+
 ## Privacy
 
 The plugin sends the symbols you ask about and your sign-in token to research.quantsignals.xyz, nothing else. Signed in, the My trades tools read your own closed trades and P&L from the accounts you connected to QuantSignals, read-only, live at request time (held in memory for five minutes, never stored); they can only read your own account.

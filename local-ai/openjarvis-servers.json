@@ -1,0 +1,14 @@
+[
+  {
+    "name": "qs-research",
+    "command": "mcp-remote",
+    "args": ["https://research.quantsignals.xyz/mcp", "--transport", "http-only", "--auth-timeout", "120"],
+    "include_tools": ["qs_research_katy_forecast", "qs_research_options_iv", "qs_research_news"]
+  },
+  {
+    "name": "fst",
+    "command": "mcp-remote",
+    "args": ["https://research.quantsignals.xyz/mcp/fst", "--transport", "http-only", "--auth-timeout", "120"],
+    "include_tools": ["qs_fst_read", "qs_fst_track_record"]
+  }
+]
