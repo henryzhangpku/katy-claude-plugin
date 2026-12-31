@@ -16,7 +16,7 @@ validating and submitting work while it is private).
 |---|---|
 | Server URL | `https://research.quantsignals.xyz/mcp` |
 | Server name (≤100) | QS Research: KATY forecasts |
-| One-liner (≤200) | KATY's AI price forecast for US stocks, ETFs and indices: chart, calibrated band and live track record, plus options IV and news. Read-only. Not personal investment advice. |
+| One-liner (≤200) | KATY's AI price forecast for US stocks, ETFs and indices: the range it expects, the chart and its live call record, plus options IV and news. Read-only. Not personal investment advice. |
 | Categories (1–5) | Finance · Data & Analytics · Research |
 | Documentation URL | https://research.quantsignals.xyz/claude |
 | Privacy policy URL | https://quantsignals.xyz/privacy-policy |
@@ -32,14 +32,14 @@ validating and submitting work while it is private).
 **Description (≤2,000)**
 
 > KATY is QuantSignals' AI price-forecast model. Connect your QuantSignals account and ask Claude for KATY's read on
-> any US stock, ETF or index. Claude shows KATY's chart right in the conversation: the recent candles, KATY's
-> forward model path from the latest bar, a ±1σ / ±2σ band sized from KATY's own backtest error and calibrated on
-> live outcomes, the backtest line (marked as a backtest), and the live record of every published KATY call since
-> June 29, 2026, scored after trading costs against SPY, so you can judge the call yourself.
+> any US stock, ETF or index. Claude shows KATY's chart right in the conversation: the range it expects
+> by the path's end, the recent candles, KATY's forward model path from the latest bar, a ±1σ / ±2σ band sized from
+> KATY's own backtest error and calibrated on live outcomes, the backtest line (marked as a backtest), and, when there
+> is one, KATY's live call record: every call counted once, scored after trading costs against SPY, with its as-of date.
 >
 > Five read-only tools:
-> • KATY price forecast: the call (BUY, SELL or NEUTRAL), expected move, where the path ends and when, the band and
->   the track record, hourly or daily, with the chart card.
+> • KATY price forecast: the ±1σ range at the path's end, where the path ends and when, its direction in one word
+>   (up, down or flat), the ±2σ band and the live call record, hourly or daily, with the chart card.
 > • Options IV: are a stock's options cheap or rich right now? Implied against realized volatility on the live chain.
 > • Market news for a ticker: the QS News Reader's recent headlines, ranked by impact and labelled good, bad or
 >   unclear for holders.
@@ -103,7 +103,7 @@ Publish setting: leave "reviewer publishes each version" for the first listing; 
 
 ## 3. Reviewer test account
 
-Policy 3D asks for "a standard testing account with sample data". Make a QuantSignals login with Premium for the
+Policy 3D asks for "a standard testing account with sample data". Make a QuantSignals login with full forecast access for the
 reviewer (a test email you control, not a real member). **Do not put it in the portal.** Send it only when a reviewer
 emails asking for test access (Verified review).
 

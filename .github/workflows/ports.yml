@@ -28,19 +28,28 @@ jobs:
           json.load(open("gemini-extension.json"))
           print("ok")
           PY
-      - name: KATY submission has no purchasing flow
+      - name: KATY and FST submissions have no purchasing flow
         run: |
           sh scripts/build_openai_zips.sh
           python3 - <<'PYTEST'
           import json, zipfile
           from pathlib import Path
-          manifest = json.load(open('plugins/katy/plugin.json'))
-          with zipfile.ZipFile(Path('dist') / f"openai-katy-{manifest['version']}.zip") as bundle:
+          FORBIDDEN = ('quantsignals.xyz/pricing', 'https://apps.apple.com', 'public plans page', '`teaser` links', 'upgraded?',
+                       'see plans', 'premium', 'qs gold', 'free account', 'unlock')
+          for plugin, skill in (('katy', 'katy-forecast'), ('fst', 'fst-read')):
+              manifest = json.load(open(f'plugins/{plugin}/plugin.json'))
               review = manifest['extensions']['com.openai']['review']
-              assert review['commerce'] is False
-              assert any(t['description'] == 'No subscription commerce' for t in review['test_cases']['negative'])
-              for name in ('plugin.json', 'README.md', 'skills/katy-forecast/SKILL.md'):
-                  content = bundle.read(name).decode().lower()
-                  for forbidden in ('https://quantsignals.xyz/pricing', 'https://apps.apple.com', 'links to the public plans page', 'offer the `teaser` links', 'upgraded?'):
-                      assert forbidden not in content, (name, forbidden)
+              assert review['commerce'] is False, plugin
+              cases = review['test_cases']
+              # OpenAI's submission form takes exactly five positive and three negative cases.
+              assert (len(cases['positive']), len(cases['negative'])) == (5, 3), plugin
+              assert any(t['description'] == 'No subscription commerce' for t in cases['negative']), plugin
+              with zipfile.ZipFile(Path('dist') / f"openai-{plugin}-{manifest['version']}.zip") as bundle:
+                  for name in ('plugin.json', 'mcp.json', 'README.md', f'skills/{skill}/SKILL.md'):
+                      content = bundle.read(name).decode().lower()
+                      for forbidden in FORBIDDEN:
+                          assert forbidden not in content, (plugin, name, forbidden)
+                      if not name.endswith('plugin.json'):  # the manifest's supportURL is the one Discord link allowed
+                          assert 'discord.gg' not in content, (plugin, name)
+          print('ok')
           PYTEST

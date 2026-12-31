@@ -1,10 +1,11 @@
 # KATY for Claude
 
-KATY's AI price forecast inside Claude: the call, the model path with its calibrated ±1σ / ±2σ band, the live hit rate
-of the published call, options IV (cheap / fair / rich) and the news, for US stocks, ETFs and indices. It is the KATY chart and the KATY TradingView extension's panel, in a conversation.
+KATY's AI price forecast inside Claude: the range it expects by the path's end, the model path with its calibrated
+±1σ / ±2σ band, its live call record when there is one, options IV (cheap / fair / rich) and the news, for US stocks,
+ETFs and indices. It is the KATY chart and the KATY TradingView extension's panel, in a conversation.
 
 **The chart.** In the Claude app (claude.ai, desktop, Cowork) the forecast comes with KATY's chart inline: the
-candles, the forward path from the model's "now", the ±1σ / ±2σ band, the dashed backtest line and the call, as the
+candles, the forward path from the model's "now", the ±1σ / ±2σ band, the dashed backtest line and the path's direction, as the
 extension draws it on TradingView. In Claude Code's terminal you get the numbers and as-of time.
 
 **Read-only, information only, not personal investment advice.** No orders, no runs, no writes. Every tool is a read on QS Research's MCP server
@@ -19,7 +20,7 @@ extension draws it on TradingView. In Claude Code's terminal you get the numbers
 ```
 
 Or just ask: "what does Katy say about TSLA this week?", "are AMD options cheap?". The `katy-forecast` skill tells
-Claude how to read and present the forecast (caption, hit rate, index proxy, stale and unavailable cases).
+Claude how to read and present the forecast (range first, caption, call record, index proxy, stale and unavailable cases).
 
 ## Install
 
